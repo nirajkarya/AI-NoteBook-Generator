@@ -151,10 +151,10 @@ This project is licensed under the Apache License 2.0.
 
 ## 👨‍💻 Author
 
-**K. Kumar**
+**Niraj Kumar**
 
 ---
 
-**AI NoteBook Generator created by K.Kumar**
+**AI NoteBook Generator created by Niraj Kumar**
 
 ⭐ Star this repo if you found it helpful!
